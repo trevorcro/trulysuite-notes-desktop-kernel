@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Facebook's SDK, linked for Continue with Facebook on the web only
+         (2026-12-18; see AndroidManifest.xml). The Meta app "Truly Suite:
+         Truly One", https://developers.facebook.com/apps/2028385761173894/ .
+         Neither is secret: the client token is made to ship in apps. -->
+    <string name="facebook_app_id" translatable="false">2028385761173894</string>
+    <string name="facebook_client_token" translatable="false">9adcd879db7092113e74ab3d42dae136</string>
+</resources>
