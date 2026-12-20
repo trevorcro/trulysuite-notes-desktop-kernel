@@ -5,7 +5,6 @@
 list(APPEND FLUTTER_PLUGIN_LIST
   audioplayers_windows
   battery_plus
-  facebook_auth_desktop
   file_selector_windows
   flutter_secure_storage_windows
   pasteboard
