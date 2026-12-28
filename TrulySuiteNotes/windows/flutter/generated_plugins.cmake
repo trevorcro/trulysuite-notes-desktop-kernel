@@ -7,6 +7,7 @@ list(APPEND FLUTTER_PLUGIN_LIST
   battery_plus
   file_selector_windows
   flutter_secure_storage_windows
+  passkeys_windows
   pasteboard
   share_plus
   url_launcher_windows
